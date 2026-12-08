@@ -1,110 +1,98 @@
-<h2 align="center">👋 Hi, I'm Husain Sakarwala</h2>
+<div align="center">
 
-<p align="center">
-  🎓 Computer Engineering @ <b>VJTI, Mumbai</b><br>
-  💻 Full-Stack Developer | AI/ML Engineer | Robotics Enthusiast<br>
-  🏆 <b>Grand Finalist, Smart India Hackathon 2025</b>
-</p>
+# Hi, I'm Husain Sakarwala 👋
 
----
+**Computer Engineering Student @ VJTI, Mumbai**  
+**Full-Stack Developer · AI/ML Engineer · Robotics Enthusiast**
 
-### 🔧 What I Do
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-111827?style=for-the-badge)](https://portfolio-one-lovat-15.vercel.app)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mohamed-husain-sakarwala-b9b0b2226)
+[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mhs.sakarwala@gmail.com)
 
-- **🔴 Redis & Concurrent Booking Systems** – Solving race conditions and high-concurrency challenges using distributed caching and atomic operations for real-time slot management
-- **🤖 RAG with LLM Evaluation** – Building production-grade retrieval-augmented generation pipelines with RAGAS/DeepEval frameworks to ensure reliability and accuracy in AI responses
-- **⚡ Next.js & React** – Full-stack web applications
-- **🔐 ML Cybersecurity** – Phishing detection, malware classification
-- **🤖 Robotics & IoT** – ESP32 firmware, embedded systems
-- **🏗️ SIH Backend** – Smart India Hackathon solutions
+</div>
 
----
+## 🚀 About Me
 
-### 💼 Deep Dives
+I build practical, scalable systems across web development, artificial intelligence, and embedded robotics. My work ranges from AI-powered public infrastructure tools and retrieval-augmented generation systems to concurrent backend services and ESP32 robotics platforms.
 
-**🔴 Redis & Concurrent Booking Systems**
+- 🏆 **Grand Finalist — Smart India Hackathon 2025**
+- 🌊 Building ML-driven groundwater management solutions
+- 🧠 Exploring RAG systems, LLM evaluation, and applied AI
+- ⚙️ Designing concurrent systems and robotics firmware
 
-[smart_parking_book_system](https://github.com/HusainS07/smart_parking_book_system) | Next.js, PostgreSQL, Upstash Redis
+## 🌟 Featured Projects
 
-**The Problem:** Thousands of users booking limited parking slots simultaneously. Without proper synchronization, double-bookings and race conditions destroy data integrity. Standard databases alone can't handle millisecond-level concurrency.
+<table>
+  <tr>
+    <td width="50%">
+      <h3><a href="https://github.com/HusainS07/Jal_shakti_SIH">Jal Shakti SIH</a></h3>
+      <p>AI-powered groundwater management platform with ML-based water-level predictions, role-specific recommendations, and real-time analytics.</p>
+      <p><b>JavaScript · React/Next.js · Machine Learning · Vercel</b></p>
+      <p><a href="https://jalshaktisih.vercel.app">Live Demo</a></p>
+    </td>
+    <td width="50%">
+      <h3><a href="https://github.com/HusainS07/BURNet-Polyp-Segmentation">BURNet Polyp Segmentation</a></h3>
+      <p>Deep-learning research and segmentation experiments for identifying polyps from medical imaging data.</p>
+      <p><b>Python · Jupyter Notebook · Deep Learning · Computer Vision</b></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <h3><a href="https://github.com/HusainS07/RAG_S_PARK">RAG S PARK</a></h3>
+      <p>Retrieval-Augmented Generation application with vector retrieval and multi-metric evaluation of generated answers.</p>
+      <p><b>Python · FastAPI · Pinecone · OpenRouter · Llama 3.3</b></p>
+    </td>
+    <td width="50%">
+      <h3><a href="https://github.com/HusainS07/smart_parking_book_system">Smart Parking System</a></h3>
+      <p>A concurrent parking reservation platform designed to prevent double bookings and handle high-traffic access safely.</p>
+      <p><b>JavaScript · Next.js · PostgreSQL · Redis</b></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <h3><a href="https://github.com/HusainS07/ROBOTICS_OTA">Robotics OTA</a></h3>
+      <p>Wireless firmware update system for ESP32-based robotic platforms, removing the need for physical access during updates.</p>
+      <p><b>C++ · ESP32 · Embedded Systems · OTA</b></p>
+    </td>
+    <td width="50%">
+      <h3><a href="https://github.com/HusainS07/PHISHING_URL">Phishing URL Detection</a></h3>
+      <p>Machine-learning approach for identifying potentially malicious or phishing URLs.</p>
+      <p><b>Python · Scikit-learn · Machine Learning</b></p>
+    </td>
+  </tr>
+</table>
 
-**Our Approach:**
-- ACID transaction booking using PostgreSQL to prevent race conditions
-- Upstash Redis for serverless edge-level rate limiting (10 attempts per 15 min per IP)
-- Transaction-safe slot booking flow with database locking
-- Client-side caching to eliminate redundant queries
-- Parameterized SQL queries to prevent injection attacks
+## 🛠️ Technical Toolkit
 
-**Results:**
-- ✅ Zero double-bookings under concurrent load
-- ✅ OWASP-hardened: 100% parameterized queries, edge brute-force protection, IDOR safeguards
-- ✅ Secure admin dashboard with role-based access control
+| Area | Technologies |
+|---|---|
+| **Languages** | Python, JavaScript, C++ |
+| **Frontend** | React, Next.js, Tailwind CSS |
+| **Backend** | FastAPI, Node.js, Express |
+| **Databases** | PostgreSQL, MongoDB, MySQL, Redis |
+| **AI / ML** | LangChain, Scikit-learn, RAG, LLM Evaluation |
+| **Cloud & Tools** | Git, GitHub, Vercel, VS Code |
+| **Hardware** | ESP32, Embedded Systems, IoT, Robotics |
 
----
+## 📊 GitHub Overview
 
-**🤖 RAG with LLM Evaluation**
+<div align="center">
 
-[RAG_S_PARK](https://github.com/HusainS07/RAG_S_PARK) | FastAPI, Pinecone, OpenRouter, Llama 3.3
+[![GitHub Stats](https://github-readme-stats.vercel.app/api?username=HusainS07&show_icons=true&theme=tokyonight&hide_border=true)](https://github.com/HusainS07)
+[![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=HusainS07&layout=compact&theme=tokyonight&hide_border=true)](https://github.com/HusainS07)
 
-**The Problem:** Most RAG systems skip validation. They retrieve documents and feed them to an LLM without checking if the answer is actually correct. Users get confident-sounding hallucinations.
+</div>
 
-**Our Approach:**
-- Pinecone vector database for high-efficiency semantic retrieval with adaptive top-K scanning
-- FastAPI asynchronous backend with health monitoring and debug endpoints
-- Multi-phase evaluation (Simple, Medium, Complex) across 150 curated questions
-- LLM-Judge scoring: Faithfulness, Answer Relevancy, Context Recall, Context Precision
-- Deterministic statistical scoring: ROUGE-L, BERTScore, Cosine Similarity
+## 🤝 Let's Connect
 
-**Evaluation Metrics (150 Test Questions):**
-- ✅ **Overall Score:** 0.838/1.0
-- ✅ **Faithfulness:** 0.818 (answers grounded in source documents)
-- ✅ **Answer Relevancy:** 0.888 (responses directly address queries)
-- ✅ **Context Precision:** 0.915 (retrieved docs are highly relevant)
-- ✅ **Context Recall:** 0.736 (comprehensive context coverage)
-- ✅ **BERTScore F1:** 0.777 (semantic similarity with ground truth)
+I'm interested in software engineering, applied AI, robotics, and building technology that solves practical problems.
 
----
+- 💼 [LinkedIn](https://www.linkedin.com/in/mohamed-husain-sakarwala-b9b0b2226)
+- 🌐 [Portfolio](https://portfolio-one-lovat-15.vercel.app)
+- 📧 [mhs.sakarwala@gmail.com](mailto:mhs.sakarwala@gmail.com)
 
-### 📁 Other Projects
+<div align="center">
 
-| Project | Tech | Description |
-|---------|------|-------------|
-| [ai-fitness-nutrition-coach](https://github.com/HusainS07/ai-fitness-nutrition-coach) | LangChain, Next.js | AI chatbot with personalized coaching |
-| [PORTFOLIO](https://github.com/HusainS07/PORTFOLIO) | Next.js, React | Professional web showcase |
-| [Phishing-Detect](https://github.com/Shree21941/Phishing-Detect) | Scikit-learn, Python | ML-based threat detection (95%+ accuracy) |
-| [ROBOTICS_OTA](https://github.com/HusainS07/ROBOTICS_OTA) | C++, ESP32 | Firmware over-the-air updates for robots |
+⭐ *Building scalable, intelligent, and real-world systems.*
 
----
-
-### 🛠️ Tech Stack
-
-**Languages:** Python • JavaScript • C++
-
-**Frontend:** Next.js • React • Tailwind CSS
-
-**Backend:** Node.js • FastAPI • Express
-
-**Databases:** MongoDB • MySQL • PostgreSQL
-
-**AI/ML:** LangChain • Scikit-learn
-
-**Tools:** Redis • Git • VS Code
-
----
-
-### 📬 Connect
-
-<p align="left">
-  <a href="https://www.linkedin.com/in/mohamed-husain-sakarwala-b9b0b2226" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="https://github.com/HusainS07" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-  <a href="mailto:mhs.sakarwala@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-</p>
-
----
-
-⭐ *Building scalable, intelligent systems.*
+</div>
