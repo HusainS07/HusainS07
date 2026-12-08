@@ -12,7 +12,6 @@
 - **🛒 Redis & Concurrent Booking Systems** – Solving race conditions and high-concurrency challenges using distributed caching and atomic operations for real-time slot management
 - **🧠 RAG with LLM Evaluation** – Building production-grade retrieval-augmented generation pipelines with RAGAS/DeepEval frameworks to ensure reliability and accuracy in AI responses
 - **🌐 Next.js & React** – Full-stack web applications
-- **🛡️ ML Cybersecurity** – Phishing detection, malware classification
 - **🤖 Robotics & IoT** – ESP32 firmware, embedded systems
 - **🏗️ SIH Backend** – Smart India Hackathon solutions
 
@@ -24,7 +23,7 @@
 
 [smart_parking_book_system](https://github.com/HusainS07/smart_parking_book_system) | Next.js, PostgreSQL, Upstash Redis
 
-**The Problem:** Thousands of users booking limited parking slots simultaneously. Without proper synchronization, double-bookings and race conditions destroy data integrity. Standard databases alone can't handle millisecond-level concurrency.
+**The Problem:** Thousands of users booking limited parking slots simultaneously. Without proper synchronization, double-bookings and race conditions can compromise data integrity.
 
 **Our Approach:**
 - ACID transaction booking using PostgreSQL to prevent race conditions
@@ -67,24 +66,25 @@
 
 | Project | Tech | Description |
 |----------|------|-------------|
+| [BURNet-Polyp-Segmentation](https://github.com/HusainS07/BURNet-Polyp-Segmentation) | Python, PyTorch | Boundary-guided deep learning for polyp segmentation |
+| [MediTrail](https://github.com/HusainS07/MediTrail) | Flutter, Firebase, Supabase | Healthcare profiles, records, timeline, and AI guidance |
 | [ai-fitness-nutrition-coach](https://github.com/HusainS07/ai-fitness-nutrition-coach) | LangChain, Next.js | AI chatbot with personalized coaching |
 | [PORTFOLIO](https://github.com/HusainS07/PORTFOLIO) | Next.js, React | Professional web showcase |
-| [Phishing-Detect](https://github.com/Shree21941/Phishing-Detect) | Scikit-learn, Python | ML-based threat detection (95%+ accuracy) |
 | [ROBOTICS_OTA](https://github.com/HusainS07/ROBOTICS_OTA) | C++, ESP32 | Firmware over-the-air updates for robots |
 
 ---
 
 ### 🛠️ Tech Stack
 
-**Languages:** Python · JavaScript · C++
+**Languages:** Python · JavaScript · Dart · C++
 
-**Frontend:** Next.js · React · Tailwind CSS
+**Frontend & Mobile:** Next.js · React · Tailwind CSS · Flutter
 
-**Backend:** Node.js · FastAPI · Express
+**Backend:** Node.js · FastAPI · Express · Supabase Edge Functions
 
-**Databases:** MongoDB · MySQL · PostgreSQL
+**Databases & Cloud:** PostgreSQL · MongoDB · MySQL · Firebase (Auth, Firestore) · Supabase
 
-**AI/ML:** LangChain · Scikit-learn
+**AI/ML:** PyTorch · LangChain · Scikit-learn · Gemini
 
 **Tools:** Redis · Git · VS Code
 
